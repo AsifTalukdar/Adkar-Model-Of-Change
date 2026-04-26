@@ -1,0 +1,276 @@
+================================================================================
+        ADKAR MODEL OF CHANGE — FULL PRESENTATION SCRIPT
+        Presented by: MD. Fuad Ibna Zaman & Kaysarul Miraj Prince
+================================================================================
+
+
+────────────────────────────────────────────────────────────────────────────────
+ SLIDE 1 — TITLE SLIDE
+ [MD. Fuad Ibna Zaman speaks]
+────────────────────────────────────────────────────────────────────────────────
+
+"Assalamu Alaikum, and a very warm good [morning/afternoon/evening] to everyone.
+
+Respected faculty, and dear fellow students — thank you for being here today.
+
+My name is MD. Fuad Ibna Zaman, and alongside my colleague Kaysarul Miraj Prince,
+we have the pleasure of presenting our study on one of the most impactful frameworks
+in modern organizational behaviour — the ADKAR Model of Change.
+
+ADKAR is not just a theoretical concept. It is a lens through which we understand
+why change efforts succeed — and more importantly, why they fail.
+
+We hope that by the end of this presentation, you'll walk away not just knowing
+what ADKAR stands for — but genuinely understanding how it thinks."
+
+
+────────────────────────────────────────────────────────────────────────────────
+ SLIDE 2 — TABLE OF CONTENTS
+ [Kaysarul Miraj Prince speaks]
+────────────────────────────────────────────────────────────────────────────────
+
+"Before we dive in, let me quickly walk you through what we'll be covering today.
+
+We'll begin by looking at the focus and objective of the ADKAR theory — the 'why'
+behind it. Then we'll walk through the five sequential steps that make up the model.
+
+After that, we'll examine the perceived value of ADKAR — what makes it useful in
+real-world change management. We'll also give you an honest critique — the strengths
+and the limitations — because no model is perfect.
+
+We'll then compare ADKAR against two other well-known frameworks: Kotter's 8-Step
+and Lewin's 3-Stage model. And finally, we'll share our own critical opinion and
+a conclusion.
+
+Let's begin."
+
+
+────────────────────────────────────────────────────────────────────────────────
+ SLIDE 3 — Q1: FOCUS & OBJECTIVE
+ [MD. Fuad Ibna Zaman speaks]
+────────────────────────────────────────────────────────────────────────────────
+
+"So — what is the focus and objective of the ADKAR theory?
+
+The answer begins with one bold belief that sits at the heart of this model:
+organisations don't change. People do.
+
+This is what sets ADKAR apart from many other frameworks. While other models focus
+on restructuring processes or redesigning systems, ADKAR asks a far more personal
+question — has THIS specific individual actually made the shift?
+
+The focus of ADKAR is entirely individual-centred. It treats organizational change
+as the sum of individual transitions. If even one group of people hasn't moved
+through the change, the organizational change is incomplete.
+
+In terms of its objectives — ADKAR is designed to:
+
+  1. Help leaders diagnose exactly WHERE change is breaking down
+  2. Guide individuals through each stage of transition
+  3. Build sequential readiness — one step at a time
+  4. Provide measurable milestones for change progress
+  5. Enable targeted interventions, rather than generic responses
+
+In short — ADKAR gives you a map, a measuring tool, and a mirror all at once."
+
+
+────────────────────────────────────────────────────────────────────────────────
+ SLIDE 4 — Q2: THE 5 STEPS OF ADKAR
+ [Kaysarul Miraj Prince speaks]
+────────────────────────────────────────────────────────────────────────────────
+
+"Now let's look at how change actually happens, according to ADKAR.
+
+The model is built on five sequential outcomes — each one must be achieved before
+the next can begin. Think of it like a staircase — you cannot skip a step.
+
+--- A  —  AWARENESS ---
+
+The first step is Awareness. Before anyone can embrace change, they need to
+understand WHY it is happening. Leaders and managers must clearly communicate the
+business rationale, the risks of staying the same, and the nature of what will change.
+Without awareness, everything else fails before it starts.
+
+--- D  —  DESIRE ---
+
+The second step is Desire — and this is where ADKAR gets genuinely interesting.
+Desire is internal. It is personal. You cannot force someone to want to change.
+What you CAN do is create the right conditions — address concerns, show benefits,
+and answer the question every individual is silently asking: 'What's in it for me?'
+
+--- K  —  KNOWLEDGE ---
+
+The third step is Knowledge. Once someone wants to change, you need to equip them
+with HOW. This includes training, documentation, coaching, and clear communication
+about new processes, behaviours, and skills required in the new state.
+
+--- A  —  ABILITY ---
+
+The fourth step is Ability. And here is a gap that most organisations overlook.
+Knowing HOW to do something and actually BEING ABLE to do it — are two very
+different things. Ability requires practice time, hands-on support, coaching,
+and the removal of barriers that prevent performance.
+
+--- R  —  REINFORCEMENT ---
+
+The fifth and final step is Reinforcement. This is what makes change permanent.
+Without recognition, follow-up, accountability mechanisms, and feedback — even
+the most successful change will fade. People will drift back to old habits.
+Reinforcement is what locks the new normal in place."
+
+
+────────────────────────────────────────────────────────────────────────────────
+ SLIDE 5 — Q3: PERCEIVED VALUE
+ [MD. Fuad Ibna Zaman speaks]
+────────────────────────────────────────────────────────────────────────────────
+
+"This brings us to our third key question — what is the perceived value of ADKAR
+in managing change?
+
+Prosci's benchmarking research — drawn from over 9,000 organisations worldwide —
+found that structured change management using ADKAR makes organisations SIX TIMES
+more likely to meet their project objectives. That is not a small number.
+
+But beyond the statistics, let me highlight four specific areas of value:
+
+First — Diagnostic Precision. Unlike vague frameworks that tell you change failed
+without telling you why, ADKAR pinpoints the exact stage where the breakdown
+occurred. Was it Awareness? Desire? Ability? Each one requires a different response.
+
+Second — Quantifiable and Trackable. Each element of ADKAR can be assessed through
+surveys and individual assessments. This means organisations can measure progress,
+compare teams, and intervene with data — not just instinct.
+
+Third — Sector-Agnostic. ADKAR has been validated across healthcare, IT, education,
+government, and beyond. Because it is rooted in human psychology rather than
+industry-specific processes, it applies wherever people are expected to change.
+
+And fourth — it Bridges Theory and Practice. It is academically grounded in
+organisational behaviour and psychology, yet practical enough for a frontline
+manager to apply the very next day. That balance is rare and valuable."
+
+
+────────────────────────────────────────────────────────────────────────────────
+ SLIDE 6 — STRENGTHS & LIMITATIONS
+ [Kaysarul Miraj Prince speaks]
+────────────────────────────────────────────────────────────────────────────────
+
+"No model is perfect — and as students of organisational behaviour, intellectual
+honesty requires us to look at both sides.
+
+On the strengths side:
+
+  — The sequential logic of ADKAR prevents common errors. You won't waste resources
+    training someone who has no desire to change in the first place.
+
+  — It produces measurable outcomes — something Lewin and Kotter simply don't offer.
+    The ROI of change management becomes visible and defensible.
+
+  — And its individual focus is genuinely its most powerful contribution. It
+    recognises that change is a deeply human experience — not just a process chart.
+
+However, we must also be honest about its limitations:
+
+  — ADKAR assumes change is linear. In reality, individuals often cycle back —
+    they may have desire one day and lose it the next. The model doesn't account
+    well for this non-linearity.
+
+  — It largely ignores power dynamics, politics, and cultural inertia — the
+    invisible forces that often determine whether change succeeds or fails.
+
+  — And its assessments rely heavily on self-reporting, which makes them
+    susceptible to social desirability bias — people may say what they think
+    managers want to hear, rather than what is true."
+
+
+────────────────────────────────────────────────────────────────────────────────
+ SLIDE 7 — COMPARISON WITH OTHER MODELS
+ [MD. Fuad Ibna Zaman speaks]
+────────────────────────────────────────────────────────────────────────────────
+
+"Let's now place ADKAR in context by comparing it with two other major frameworks.
+
+Kotter's 8-Step Model focuses on organisational-level change and is driven by
+leadership. It is comprehensive but complex — and it offers no systematic way
+to measure individual readiness. It is best suited for large-scale transformation
+programmes where senior leadership alignment is the primary challenge.
+
+Lewin's 3-Stage Model — Unfreeze, Change, Refreeze — is elegant in its simplicity
+and highly flexible. But it operates at the group or behavioural level, and like
+Kotter, it does not give you a way to diagnose individual failure points.
+
+ADKAR, by contrast, is the only one of the three that systematically asks:
+'Where exactly is this specific person stuck — and what do we do about it?'
+
+That diagnostic capability is unique. It does not replace Kotter or Lewin —
+it complements them. Together, they cover both the systemic and the individual
+dimensions of change."
+
+
+────────────────────────────────────────────────────────────────────────────────
+ SLIDE 8 — CRITICAL OPINION
+ [Kaysarul Miraj Prince speaks]
+────────────────────────────────────────────────────────────────────────────────
+
+"Before we conclude, we want to share our own critical perspective on ADKAR.
+
+The case FOR it is strong. It is one of the most practically useful frameworks in
+the change management literature. Its insistence on measuring individual readiness —
+rather than just process completion — fills a genuine gap that other models leave open.
+For practitioners, its diagnostic clarity is genuinely valuable and hard to replace.
+
+However, scholars like Robert Marshak have rightly cautioned that ADKAR's linear
+logic clashes with how change actually unfolds in complex organisations. Real change
+involves power struggles, cultural resistance, and emergent dynamics that a
+five-stage sequential model simply cannot fully capture.
+
+Our verdict? Use ADKAR as a diagnostic complement — not as a standalone solution.
+Pair it with more systemic frameworks to get the full picture.
+
+As we see it, ADKAR is better at telling you WHERE you are, than HOW to get
+where you're going. And that is still enormously valuable — as long as you
+know its limits."
+
+
+────────────────────────────────────────────────────────────────────────────────
+ SLIDE 9 — CONCLUSION
+ [Both speakers — MD. Fuad Ibna Zaman leads, Kaysarul Miraj Prince closes]
+────────────────────────────────────────────────────────────────────────────────
+
+[MD. Fuad Ibna Zaman:]
+
+"To conclude — the ADKAR model earns its place in the academic canon not because
+it is a perfect theory, but because it asks the right question.
+
+Not 'has the system changed?' — but 'has this specific person changed?'
+
+That human-centred precision is ADKAR's enduring contribution. And for students
+of organisational behaviour, understanding it, critiquing it, and knowing when
+to apply it — is a genuinely important skill.
+
+Change is not organisational. It is personal. And ADKAR never lets you forget that."
+
+[Kaysarul Miraj Prince:]
+
+"On behalf of both of us — MD. Fuad Ibna Zaman and myself, Kaysarul Miraj Prince —
+we would like to sincerely thank our respected faculty for the opportunity to
+explore this topic, and we thank each and every one of you for your time
+and attention today.
+
+We hope this presentation gave you not just knowledge about ADKAR —
+but a new way of thinking about change itself.
+
+We are now happy to take any questions you may have.
+Thank you so much."
+
+
+================================================================================
+ END OF SCRIPT
+================================================================================
+
+Notes for presenters:
+  - Estimated total time: 12–16 minutes
+  - Slides 3, 4, 5 are the longest — pace yourself
+  - Make eye contact during the bold statements (especially Slide 9)
+  - You may split speaking duties differently if preferred
+================================================================================
